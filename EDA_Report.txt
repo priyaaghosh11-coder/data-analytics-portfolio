@@ -1,0 +1,28 @@
+
+EXPLORATORY DATA ANALYSIS REPORT
+
+1. Dataset Overview
+Rows: 200
+Columns: 18
+
+2. Data Quality
+Missing Values: 0
+Duplicate Rows: 0
+
+3. Financial Summary
+Total Sales: 265932.58
+Total Profit: 24357.18
+Average Discount: 0.11
+
+4. Business Insights
+Most Profitable Category:
+Office Supplies
+
+Highest Revenue Region:
+South
+
+Most Profitable Product:
+Binders
+
+Highest Revenue Customer:
+Customer 08
